@@ -1,0 +1,9 @@
+{
+    "name": "ウルトラディアンタイマー",
+    "short_name": "Ultradian",
+    "start_url": "./pomodoro.html",
+    "display": "standalone",
+    "background_color": "#0f0f1a",
+    "theme_color": "#0f0f1a",
+    "orientation": "portrait"
+}
